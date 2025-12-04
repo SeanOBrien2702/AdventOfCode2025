@@ -1,10 +1,5 @@
-﻿// See https://aka.ms/new-console-template for more information
-//AdventOfCode2025;
-
-//Console.WriteLine("Hello, World!");
+﻿//AdventOfCode2025;
 using AdventOfCode2025;
-
-//AdventOfCode2025.Day1 day = new AdventOfCode2025.Day1();
 
 internal class Program
 {
@@ -13,8 +8,7 @@ internal class Program
     {
         Console.Write("Select day: ");
         ConsoleKeyInfo key = Console.ReadKey();
-        //key.Key
-        IChallenge day = new Day3();
+        IChallenge day = new Day1();
         switch (key.KeyChar)
         {
             case '1':
@@ -29,17 +23,13 @@ internal class Program
                 day = new Day3();
                 day.ProcessChallenge();
                 break;
+            case '4':
+                day = new Day4();
+                day.ProcessChallenge();
+                break;
             default:
                 break;
         }
-        
-       // day.ProcessStarTwo();
-        //Day6 day = new Day6();
-        //day.Process();
-
-        //Console.WriteLine("number lines "+ args.Count());
-
-
         Console.ReadLine();
     }
 }
